@@ -1,0 +1,91 @@
+/* ── Movie Recommender — Custom Styles ── */
+
+/* Movie card grid item */
+.movie-card {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    border: 1px solid #0f3460;
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 0.75rem;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.movie-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(15, 52, 96, 0.6);
+}
+
+.movie-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #e2e8f0;
+    margin-bottom: 0.3rem;
+}
+
+.movie-meta {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-bottom: 0.4rem;
+}
+
+.predicted-rating {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #f59e0b;
+}
+
+/* Genre tag */
+.genre-tag {
+    display: inline-block;
+    background-color: #0f3460;
+    color: #93c5fd;
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 0.75rem;
+    margin: 2px;
+}
+
+/* Hero header */
+.hero-title {
+    font-size: 2.4rem;
+    font-weight: 800;
+    background: linear-gradient(90deg, #60a5fa, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.2rem;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: #94a3b8;
+}
+
+/* Stat card */
+.stat-card {
+    text-align: center;
+    padding: 1rem;
+    border-radius: 8px;
+    background: #1e293b;
+}
+
+.stat-number {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #60a5fa;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #94a3b8;
+}
+
+/* Timing badge */
+.timing-badge {
+    display: inline-block;
+    background: #064e3b;
+    color: #6ee7b7;
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
